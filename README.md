@@ -1,5 +1,6 @@
 # CV-HW4
 I'm exhausted. HELP ME 🤦‍♂️
 
-## مستندات
-- [راهنمای ایجاد Release](RELEASES.md) - نحوه ایجاد نسخه‌های جدید (releases)
+## Documentation | مستندات
+- [Release Creation Guide](RELEASES_EN.md) (English)
+- [راهنمای ایجاد Release](RELEASES.md) (فارسی)
